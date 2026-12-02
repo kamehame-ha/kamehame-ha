@@ -6,6 +6,3 @@
 - 👨‍💻 My website (nothing special) [https://kame.pro](https://kame.pro)
 
 - 📫 How to reach me **Discord: kamehame_ha**
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=kamehame-ha&show_icons=true&locale=en" alt="kamehame-ha" /></p>
-
