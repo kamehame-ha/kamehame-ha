@@ -7,5 +7,5 @@
 
 - 📫 How to reach me **Discord: kamehame_ha**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kamehame-ha&show_icons=true&locale=en" alt="kamehame-ha" /></p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=kamehame-ha&show_icons=true&locale=en" alt="kamehame-ha" /></p>
 
